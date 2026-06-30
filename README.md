@@ -225,19 +225,19 @@ The following scenarios were verified:
 
 ### 1. Create Event (201 Created)
 
-![Create Event](screenshots/create-event.png)
+![Create Event](Screenshots/create-event.png)
 
 ### 2. Create Reservation (201 Created)
 
-![Create Reservation](screenshots/create-reservation.png)
+![Create Reservation](Screenshots/create-reservation.png)
 
 ### 3. Overbooking Validation (400 Bad Request)
 
-![Overbooking](screenshots/overbooking.png)
+![Overbooking](Screenshots/overbooking.png)
 
 ### 4. Cancel Reservation (200 OK)
 
-![Cancel Reservation](screenshots/cancel-reservation.png)
+![Cancel Reservation](Screenshots/cancel-reservation.png)
 ## Author
 
 **Asma Kaiser**
