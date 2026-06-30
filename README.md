@@ -183,6 +183,11 @@ eventhub/
 ├── manage.py
 ├── requirements.txt
 ├── README.md
+├── screenshots/
+│   ├── create-event.png
+│   ├── create-reservation.png
+│   ├── overbooking.png
+│   └── cancel-reservation.png
 │
 ├── eventhub/
 │
@@ -216,6 +221,23 @@ The following scenarios were verified:
 
 ---
 
+## API Testing Screenshots
+
+### 1. Create Event (201 Created)
+
+![Create Event](screenshots/create-event.png)
+
+### 2. Create Reservation (201 Created)
+
+![Create Reservation](screenshots/create-reservation.png)
+
+### 3. Overbooking Validation (400 Bad Request)
+
+![Overbooking](screenshots/overbooking.png)
+
+### 4. Cancel Reservation (200 OK)
+
+![Cancel Reservation](screenshots/cancel-reservation.png)
 ## Author
 
 **Asma Kaiser**
